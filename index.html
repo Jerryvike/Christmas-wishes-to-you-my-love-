@@ -1,98 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#1a0f12" />
+  <title>Merry Christmas, My Love 🎄❤️</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap');
 
-<div id="letter">
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
 
-<h2>To My Forever Love ❤️🥹</h2>
+    body {
+      min-height: 100vh;
+      background: radial-gradient(circle at top, #1f4037 0%, #1a0f12 60%, #0d0709 100%);
+      color: #fff6f0;
+      font-family: 'Poppins', sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      overflow-x: hidden;
+      position: relative;
+    }
 
-<p>
-Merry Christmas, my heartbeat! 🎄❤️
-I wish you could see yourself through my eyes.
-You would understand just how precious you are to me.
-</p>
+    .snow-container {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 1;
+      overflow: hidden;
+    }
 
-<p>
-Baby, I want to make you a promise.
-I promise to stand by you, not only when life is beautiful,
-but also when things become difficult.
-I want to be beside you through the sunshine and the rain.
-</p>
+    .snowflake {
+      position: absolute;
+      top: -10px;
+      color: rgba(255, 255, 255, 0.85);
+      user-select: none;
+      animation: fall linear infinite;
+    }
 
-<p>
-I promise to keep choosing you, even on the days
-when things aren't easy. I promise to keep learning
-how to love you better, to listen to you, understand you,
-respect you and appreciate every little thing about you.
-</p>
+    @keyframes fall {
+      to { transform: translateY(105vh) rotate(360deg); }
+    }
 
-<p>
-I don't just want you in my Christmas celebrations.
-I want you in my future, in my plans, in my dreams,
-and in every beautiful chapter life has yet to write.
-I pray that one day we will look back at where we started
-and smile at how far we've come together. ❤️
-</p>
+    .container {
+      position: relative;
+      z-index: 2;
+      max-width: 720px;
+      width: 90%;
+      margin: 50px auto 30px;
+      padding: 40px 30px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 217, 130, 0.25);
+      border-radius: 24px;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5), 0 0 30px rgba(255, 217, 130, 0.08);
+      text-align: center;
+    }
 
-<p>
-Whenever you feel weak, remember that you have someone
-who believes in you. Whenever you feel like giving up,
-remember that your dreams are worth fighting for.
-I will always be one of the people cheering you on.
-</p>
+    .badge {
+      display: inline-block;
+      padding: 6px 16px;
+      background: rgba(200, 35, 51, 0.35);
+      border: 1px solid rgba(255, 217, 130, 0.4);
+      border-radius: 50px;
+      font-size: 0.8rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #ffd982;
+      margin-bottom: 18px;
+    }
 
-<p>
-I cannot promise that we will never disagree,
-or that every day will be perfect.
-But I can promise to communicate, to make efforts,
-to never take your love for granted,
-and to keep working towards a beautiful future together.
-</p>
+    h1 {
+      font-family: 'Great Vibes', cursive;
+      font-size: 3.4rem;
+      color: #ffd982;
+      text-shadow: 0 0 18px rgba(255, 217, 130, 0.45);
+      margin-bottom: 12px;
+      line-height: 1.2;
+    }
 
-<p>
-I want to grow with you, laugh with you,
-travel with you, achieve great things with you,
-and create memories that we will tell our children about someday. 🥹❤️
-</p>
+    .subtitle {
+      font-size: 1rem;
+      color: #f3dede;
+      font-weight: 300;
+      margin-bottom: 28px;
+    }
 
-<p>
-You are not just someone I love.
-You are someone I want to build something meaningful with.
-And if life gives me the opportunity,
-I would love to keep calling you mine for a lifetime. 💍
-</p>
+    .divider {
+      width: 80px;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, #ffd982, transparent);
+      margin: 25px auto;
+      border: 0;
+    }
 
-<p>
-So, my beautiful queen, never doubt your worth.
-Never stop dreaming. Never stop smiling.
-You deserve happiness, success, peace and genuine love.
-</p>
+    .message {
+      font-size: 1.02rem;
+      line-height: 1.85;
+      color: #fff2ec;
+      margin-bottom: 25px;
+      font-weight: 300;
+      text-align: left;
+    }
 
-<h2>My Promise To You ❤️</h2>
+    .message p {
+      margin-bottom: 18px;
+    }
 
-<p style="text-align:center;">
-I choose you today.<br>
-I will keep choosing you tomorrow.<br>
-And I hope to keep choosing you for all the
-tomorrows life gives us. ❤️
-</p>
+    .promises {
+      text-align: left;
+      background: rgba(0, 0, 0, 0.28);
+      border-left: 3px solid #ffd982;
+      border-radius: 12px;
+      padding: 22px 24px;
+      margin: 25px 0;
+      line-height: 1.85;
+      color: #f8e8e0;
+      font-weight: 300;
+    }
 
-<p style="text-align:center;font-size:27px;">
-❤️ ♾️ 💍 ❤️
-</p>
+    .promises h2 {
+      font-size: 1.15rem;
+      color: #ffd982;
+      margin-bottom: 14px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
 
-<p style="text-align:center;color:#ffd982;">
-MERRY CHRISTMAS, MY FOREVER GIRL! 🎄👑
-</p>
+    .promises p {
+      margin-bottom: 14px;
+    }
 
-<p style="text-align:center;">
-Forever yours, with love. ❤️
-</p>
+    .promises p:last-child {
+      margin-bottom: 0;
+    }
 
-</div>
+    .centered {
+      text-align: center;
+    }
 
-<footer class="footer">
-  Made with endless love, just for you. ❤️
-  <br>Christmas 2026 🎄
-  <br><br>
-  <span style="color:#ffd982; letter-spacing:2px;">
-    PUBLISHED BY RTR DC
-  </span>
-</footer>
+    .footer {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      text-align: center;
+      padding: 25px 15px 35px;
+      font-size: 0.9rem;
+      line-height: 1.7;
+      color: #e8d5d5;
+    }
+
+    .gold {
+      color: #ffd982;
+      letter-spacing: 2px;
+    }
+
+    @media (max-width: 500px) {
+      h1 { font-size: 2.6rem; }
+      .container { padding: 30px 20px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="snow-container" aria-hidden="true"></div>
+
+  <main class="container">
+    <span class="badge">Merry Christmas</span>
+    <h1>To My Forever Love ❤️🥹</h1>
+    <p class="subtitle">A little Christmas note from my heart to yours 🎄❤️</p>
+    <hr class="divider" />
+
+    <section class="message" aria-label="Christmas love letter">
+      <p>
+        Merry Christmas, my heartbeat! 🎄❤️
+        I wish you could see yourself through my eyes.
+        You would understand just how precious you are to me.
+      </p>
+
+      <p>
+        Baby, I want to make you a promise.
+        I promise to stand by you, not only when life is beautiful,
+        but also when things become difficult.
+        I want to be beside you through the sunshine and the rain.
+      </p>
+
+      <p>
+        I promise to keep choosing you, even on the days
+        when things aren't easy. I promise to keep learning
+        how to love you better, to listen to you, understand you,
+        respect you and appreciate every little thing about you.
+      </p>
+
+      <p>
+        I don't just want you in my Christmas celebrations.
+        I want you in my future, in my plans, in my dreams,
+        and in every beautiful chapter life has yet to write.
+        I pray that one day we will look back at where we started
+        and smile at how far we've come together. ❤️
+      </p>
+
+      <p>
+        Whenever you feel weak, remember that you have someone
+        who believes in you. Whenever you feel like giving up,
+        remember that your dreams are worth fighting for.
+        I will always be one of the people cheering you on.
+      </p>
+
+      <p>
+        I cannot promise that we will never disagree,
+        or that every day will be perfect.
+        But I can promise to communicate, to make efforts,
+        to never take your love for granted,
+        and to keep working towards a beautiful future together.
+      </p>
+
+      <p>
+        I want to grow with you, laugh with you,
+        travel with you, achieve great things with you,
+        and create memories that we will tell our children about someday. 🥹❤️
+      </p>
+
+      <p>
+        You are not just someone I love.
+        You are someone I want to build something meaningful with.
+        And if life gives me the opportunity,
+        I would love to keep calling you mine for a lifetime. 💍
+      </p>
+
+      <p>
+        So, my beautiful queen, never doubt your worth.
+        Never stop dreaming. Never stop smiling.
+        You deserve happiness, success, peace and genuine love.
+      </p>
+    </section>
+
+    <section class="promises" aria-label="My promise to you">
+      <h2>My Promise To You ❤️</h2>
+      <p class="centered">
+        I choose you today.<br />
+        I will keep choosing you tomorrow.<br />
+        And I hope to keep choosing you for all the
+        tomorrows life gives us. ❤️
+      </p>
+      <p class="centered" style="font-size:27px;">❤️ ♾️ 💍 ❤️</p>
+      <p class="centered gold">MERRY CHRISTMAS, MY FOREVER GIRL! 🎄👑</p>
+      <p class="centered">Forever yours, with love. ❤️</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    Made with endless love, just for you. ❤️
+    <br />Christmas 2026 🎄
+    <br /><br />
+    <span class="gold">PUBLISHED BY RTR DC</span>
+  </footer>
+
+  <script>
+    const snowContainer = document.querySelector('.snow-container');
+    const snowflakeCount = 36;
+
+    for (let i = 0; i < snowflakeCount; i += 1) {
+      const snowflake = document.createElement('span');
+      snowflake.className = 'snowflake';
+      snowflake.textContent = '❄';
+      snowflake.style.left = `${Math.random() * 100}%`;
+      snowflake.style.opacity = `${0.35 + Math.random() * 0.65}`;
+      snowflake.style.fontSize = `${10 + Math.random() * 14}px`;
+      snowflake.style.animationDuration = `${7 + Math.random() * 10}s`;
+      snowflake.style.animationDelay = `${Math.random() * -17}s`;
+      snowContainer.appendChild(snowflake);
+    }
+  </script>
+</body>
+</html>
